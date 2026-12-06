@@ -298,12 +298,12 @@ no prompt-library, policy, decision, user-model, or private-key authority.
 | Repository | Purpose | Primary focus |
 |---|---|---|
 | `ellmos-core` (deployment-provided) | Core runtime and prompt library | Agent runtime, prompt management, local workflows |
-| [`clutch`](https://github.com/ellmos-ai/clutch) | Provider switching and multi-LLM engine | Model routing, streaming, structured output |
-| [`workflowhooker`](https://github.com/ellmos-ai/workflowhooker) | Transparent workflow interception | Deterministic interception and lifecycle auditing |
-| [`memoryhooker`](https://github.com/ellmos-ai/memoryhooker) | Context and memory interception | Memory lifecycle hooks and boundary protection |
-| [`policy-registry`](https://github.com/ellmos-ai/policy-registry) | Policy registration and validation | Multi-agent governance and policy lifecycle |
-| [`sqlite-transit-sync`](https://github.com/ellmos-ai/sqlite-transit-sync) | SQLite replication and synchronization | Bidirectional diffs and transit synchronization |
-| [`system-gap-master`](https://github.com/ellmos-ai/system-gap-master) | Gap analysis and architecture audit | Architecture parity and invariant verification |
+| [`clutch`](https://github.com/open201miles/clutch) | Provider switching and multi-LLM engine | Model routing, streaming, structured output |
+| [`workflowhooker`](https://github.com/open201miles/workflowhooker) | Transparent workflow interception | Deterministic interception and lifecycle auditing |
+| [`memoryhooker`](https://github.com/open201miles/memoryhooker) | Context and memory interception | Memory lifecycle hooks and boundary protection |
+| [`policy-registry`](https://github.com/open201miles/policy-registry) | Policy registration and validation | Multi-agent governance and policy lifecycle |
+| [`sqlite-transit-sync`](https://github.com/open201miles/sqlite-transit-sync) | SQLite replication and synchronization | Bidirectional diffs and transit synchronization |
+| [`system-gap-master`](https://github.com/open201miles/system-gap-master) | Gap analysis and architecture audit | Architecture parity and invariant verification |
 
 ## Development
 

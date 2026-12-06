@@ -90,7 +90,7 @@ def test_pyproject_config_integrity():
     assert project.get("requires-python") == ">=3.11"
     assert "cryptography>=43" in project.get("dependencies", [])
     assert project.get("urls", {}).get("Repository") == (
-        "https://github.com/ellmos-ai/prompt-evidence-collector"
+        "https://github.com/open201miles/prompt-evidence-collector"
     )
     assert "Development Status :: 4 - Beta" in project.get("classifiers", [])
 

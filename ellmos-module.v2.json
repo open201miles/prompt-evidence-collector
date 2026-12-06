@@ -42,7 +42,7 @@
   },
   "source_of_truth": {
     "type": "git-repository",
-    "repository": "https://github.com/ellmos-ai/prompt-evidence-collector",
+    "repository": "https://github.com/open201miles/prompt-evidence-collector",
     "path": "."
   }
 }
