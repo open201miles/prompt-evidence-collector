@@ -311,12 +311,12 @@ Private-Key-Autorität.
 | Repository | Zweck | Hauptfokus |
 |---|---|---|
 | `ellmos-core` (vom Deployment bereitgestellt) | Kernlaufzeit und Promptbibliothek | Agentenlaufzeit, Promptverwaltung, lokale Workflows |
-| [`clutch`](https://github.com/ellmos-ai/clutch) | Providerwechsel und Multi-LLM-Engine | Modellrouting, Streaming, strukturierte Ausgaben |
-| [`workflowhooker`](https://github.com/ellmos-ai/workflowhooker) | Transparente Workflow-Interzeption | Deterministische Interzeption und Lifecycle-Auditing |
-| [`memoryhooker`](https://github.com/ellmos-ai/memoryhooker) | Kontext- und Speicherinterzeption | Speicher-Lifecycle-Hooks und Grenzschutz |
-| [`policy-registry`](https://github.com/ellmos-ai/policy-registry) | Policy-Registrierung und Validierung | Multi-Agenten-Governance und Policy-Lifecycle |
-| [`sqlite-transit-sync`](https://github.com/ellmos-ai/sqlite-transit-sync) | SQLite-Replikation und Synchronisation | Bidirektionale Diffs und Transit-Synchronisation |
-| [`system-gap-master`](https://github.com/ellmos-ai/system-gap-master) | Gap-Analyse und Architekturaudit | Architekturparität und Invariantenprüfung |
+| [`clutch`](https://github.com/open201miles/clutch) | Providerwechsel und Multi-LLM-Engine | Modellrouting, Streaming, strukturierte Ausgaben |
+| [`workflowhooker`](https://github.com/open201miles/workflowhooker) | Transparente Workflow-Interzeption | Deterministische Interzeption und Lifecycle-Auditing |
+| [`memoryhooker`](https://github.com/open201miles/memoryhooker) | Kontext- und Speicherinterzeption | Speicher-Lifecycle-Hooks und Grenzschutz |
+| [`policy-registry`](https://github.com/open201miles/policy-registry) | Policy-Registrierung und Validierung | Multi-Agenten-Governance und Policy-Lifecycle |
+| [`sqlite-transit-sync`](https://github.com/open201miles/sqlite-transit-sync) | SQLite-Replikation und Synchronisation | Bidirektionale Diffs und Transit-Synchronisation |
+| [`system-gap-master`](https://github.com/open201miles/system-gap-master) | Gap-Analyse und Architekturaudit | Architekturparität und Invariantenprüfung |
 
 ## Entwicklung
 

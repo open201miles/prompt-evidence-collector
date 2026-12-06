@@ -17,7 +17,7 @@
 If you discover a potential security vulnerability in `prompt-evidence-collector`, please report it responsibly:
 
 - **Private Reporting**: Do **NOT** file a public GitHub issue for security vulnerabilities.
-- **Contact**: Submit details via [GitHub Security Advisories](https://github.com/ellmos-ai/prompt-evidence-collector/security/advisories) or privately to the project maintainers.
+- **Contact**: Submit details via [GitHub Security Advisories](https://github.com/open201miles/prompt-evidence-collector/security/advisories) or privately to the project maintainers.
 - **Response Timeline**: We acknowledge vulnerability reports within 48 hours and provide remediation status updates.
 
 ---
@@ -39,5 +39,5 @@ If you discover a potential security vulnerability in `prompt-evidence-collector
 Wenn Sie eine potenzielle Sicherheitslücke entdecken:
 
 - **Vertrauliche Meldung**: Bitte eröffnen Sie **keine** öffentlichen GitHub-Issues für Sicherheitslücken.
-- **Kontakt**: Nutzen Sie die [GitHub Security Advisories](https://github.com/ellmos-ai/prompt-evidence-collector/security/advisories) oder wenden Sie sich direkt vertraulich an die Maintainer.
+- **Kontakt**: Nutzen Sie die [GitHub Security Advisories](https://github.com/open201miles/prompt-evidence-collector/security/advisories) oder wenden Sie sich direkt vertraulich an die Maintainer.
 - **Reaktionszeit**: Sicherheitsmeldungen werden innerhalb von 48 Stunden bestätigt.
