@@ -6,12 +6,8 @@
 [![Deutsch](https://img.shields.io/badge/Sprache-Deutsch-de.svg)](README_de.md)
 [![Version](https://img.shields.io/badge/Version-0.4.0-informational.svg)](pyproject.toml)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
-[![Tests](https://img.shields.io/badge/Tests-139%20Passed-brightgreen.svg)](tests/)
-[![CI](https://img.shields.io/badge/CI-Passing-brightgreen.svg)](tests/)
 [![Code Style](https://img.shields.io/badge/Code%20Style-Ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![Lizenz](https://img.shields.io/badge/Lizenz-MIT-green.svg)](LICENSE)
-[![Sicherheit](https://img.shields.io/badge/Sicherheit-Local--First%20%2F%20Zero--Egress-success.svg)](SECURITY.md)
-[![Sicherheits-SLA](https://img.shields.io/badge/Sicherheits--SLA-48h%20Response-blueviolet.svg)](SECURITY.md)
 [![Plattformen](https://img.shields.io/badge/Plattformen-Windows%20%7C%20Linux%20%7C%20macOS-informational.svg)](pyproject.toml)
 [![Ökosystem](https://img.shields.io/badge/Ökosystem-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
 [![Dachorganisation](https://img.shields.io/badge/Dach-open--bricks-informational.svg)](https://github.com/open-bricks)
@@ -129,7 +125,7 @@ Die folgenden Invarianten werden über alle Betriebspfade hinweg formal geprüft
 | `INV-GATE-07` | Status-Promotion | Begrenzte Übergänge (`not-reviewed -> candidate/rejected`, `candidate -> curated/rejected`) via `PromotionGate` | `PromotionGateError` |
 | `INV-BYTE-08` | Byte-Genauigkeit | Exakte UTF-8-Byte-Prüfung ohne Zeilenumbruch-Normalisierung (LF, CRLF byte-identisch) | `EvidenceIntegrityError` |
 | `INV-TRUST-09` | Trust-Enrollment | Deterministischer Read-only-`plan` und Ed25519-gebundenes `apply` gegen Bootstrap-Autorität | `TrustEnrollmentError` |
-| `INV-SLA-10` | Schwachstellen-SLA | 48-Stunden-Reaktions-SLA und 5-Werktage-Triage-Zusage gemäß Sicherheitsrichtlinie | Definiert in `SECURITY.md` |
+| `INV-SLA-10` | Schwachstellen-SLA | 48-Stunden-Reaktions-SLA und 5-Werktage-Triage-Zielfrist gemäß Sicherheitsrichtlinie | Definiert in `SECURITY.md` |
 
 ## Installation
 
