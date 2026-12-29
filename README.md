@@ -6,12 +6,8 @@
 [![Deutsch](https://img.shields.io/badge/Sprache-Deutsch-de.svg)](README_de.md)
 [![Version](https://img.shields.io/badge/Version-0.4.0-informational.svg)](pyproject.toml)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
-[![Tests](https://img.shields.io/badge/Tests-139%20Passed-brightgreen.svg)](tests/)
-[![CI](https://img.shields.io/badge/CI-Passing-brightgreen.svg)](tests/)
 [![Code Style](https://img.shields.io/badge/Code%20Style-Ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Security](https://img.shields.io/badge/Security-Local--First%20%2F%20Zero--Egress-success.svg)](SECURITY.md)
-[![Security SLA](https://img.shields.io/badge/Security%20SLA-48h%20Response-blueviolet.svg)](SECURITY.md)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Linux%20%7C%20macOS-informational.svg)](pyproject.toml)
 [![Ecosystem](https://img.shields.io/badge/Ecosystem-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
 [![Umbrella](https://img.shields.io/badge/Umbrella-open--bricks-informational.svg)](https://github.com/open-bricks)
@@ -127,7 +123,7 @@ The following invariants are formally verified and enforced across all operation
 | `INV-GATE-07` | State Promotion | Restricted transitions (`not-reviewed -> candidate/rejected`, `candidate -> curated/rejected`) via `PromotionGate` | `PromotionGateError` |
 | `INV-BYTE-08` | Byte Preservation | Exact UTF-8 byte hashing without newline normalization (LF, CRLF byte-exact round-trip) | `EvidenceIntegrityError` |
 | `INV-TRUST-09` | Trust Enrollment | Deterministic read-only `plan` and Ed25519-pinned `apply` against immutable bootstrap authority | `TrustEnrollmentError` |
-| `INV-SLA-10` | Vulnerability Response | 48-hour response SLA and 5-business-day triage commitment per security policy | Tracked in `SECURITY.md` |
+| `INV-SLA-10` | Vulnerability Response | 48-hour response SLA and 5-business-day triage goal per security policy | Tracked in `SECURITY.md` |
 
 ## Installation
 

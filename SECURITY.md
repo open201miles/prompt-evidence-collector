@@ -1,5 +1,9 @@
 # Security Policy / Sicherheitsrichtlinien
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ## English
 
 ### Local-First & Zero-Egress Security Invariants
@@ -18,7 +22,7 @@ If you discover a potential security vulnerability in `prompt-evidence-collector
 
 - **Private Reporting**: Do **NOT** file a public GitHub issue for security vulnerabilities.
 - **Contact**: Submit details via [GitHub Security Advisories](https://github.com/open201miles/prompt-evidence-collector/security/advisories) or privately to the project maintainers.
-- **Response Timeline**: We acknowledge vulnerability reports within 48 hours and provide remediation status updates.
+- **Response Timeline**: We aim to acknowledge vulnerability reports within 48 hours and provide remediation status updates.
 
 ---
 
